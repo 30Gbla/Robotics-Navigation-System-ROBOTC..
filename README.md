@@ -1,6 +1,6 @@
 # Robotics Navigation System (ROBOTC)
 
-This is a school robotics project using ROBOTC and LEGO Mindstorms. It explores how a robot can respond to sensor readings and control its motors.
+This is a school robotics project using ROBOTC and LEGO Mindstorms, submitted on 20 January 2026. It explores how a robot can respond to sensor readings and control its motors.
 
 ## Source code
 
@@ -37,4 +37,4 @@ Open `source/PartC.c` in ROBOTC, select the matching EV3 configuration, and comp
 
 ## Project history
 
-The repository was first published in May 2026. The original [commit history](https://github.com/30Gbla/Robotics-Navigation-System-ROBOTC../commits/main/) and [evidence](screenshots/) have been retained. The source file and corrected documentation were added in December 2026.
+The coursework was submitted on 20 January 2026 at 21:03. The repository was first published in May 2026. The original [commit history](https://github.com/30Gbla/Robotics-Navigation-System-ROBOTC../commits/main/) and [evidence](screenshots/) have been retained. The source file and corrected documentation were added in December 2026.
