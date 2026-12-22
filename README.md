@@ -1,76 +1,40 @@
 # Robotics Navigation System (ROBOTC)
 
-## Project Overview
+This is a school robotics project using ROBOTC and LEGO Mindstorms. It explores how a robot can respond to sensor readings and control its motors.
 
-The Robotics Navigation System is a ROBOTC-based autonomous robot control project designed to navigate environments using sensor-based logic. The robot detects colors and responds with automated movement decisions, demonstrating practical applications of robotics programming and embedded systems concepts.
+## Source code
 
----
+[PartC.c](source/PartC.c) is the original school exercise file. It uses the EV3 REMBOT configuration in ROBOTC.
 
-## Problem Statement
+The file contains four exercises. The first three are retained as comments, and the fourth is the active program.
 
-Manual robot navigation can be inefficient and inaccurate in dynamic environments. This project aims to automate robot movement using sensor input and decision-making logic, improving navigation accuracy and autonomous control.
+| Exercise | Purpose | Status in the file |
+| --- | --- | --- |
+| 1 | Move forward and stop when red is detected | Commented |
+| 2 | Stop at red, wait for green and count three intersections | Commented |
+| 3 | Stop when the sonar detects an object nearby, then continue when clear | Commented |
+| 4 | Adjust the left and right motors according to reflected light | Active |
 
----
+The active exercise uses a reflected-light threshold of 20 and changes the motor speeds depending on the sensor reading. This is a simple way to practise conditions, loops and motor control.
 
-## Features
+## Project evidence
 
-- Autonomous robot navigation
-- Motor control programming
-- Sensor-based movement decisions
-- Color detection functionality
-- Obstacle and path response logic
-- Loop-based continuous navigation
-- Conditional movement handling
+### ROBOTC simulation
 
----
+The screenshot shows the Ruins of Atlantis virtual environment and part of a ROBOTC program with left- and right-turn functions. The editor status shows **0 errors and 1 warning** at that point. It is evidence of the original class work, not a compilation result for PartC.c.
 
-## Technologies Used
+![ROBOTC editor and Ruins of Atlantis virtual environment](screenshots/homepage.PNG)
 
-- ROBOTC
-- Embedded Programming
-- Sensor Integration
-- Conditional Logic
-- Loops and Functions
-- Autonomous Navigation Algorithms
+### Physical robot
 
----
+The photo shows a LEGO Mindstorms EV3 robot in the computer lab.
 
-## Screenshots
+<img src="screenshots/robotic.jpg" alt="LEGO Mindstorms EV3 robot in the lab" width="520">
 
-### Robot Setup
-![Robot Setup](screenshots/robot-setup.png)
+## How to run
 
-### Navigation Testing
-![Navigation Testing](screenshots/navigation-test.png)
+Open `source/PartC.c` in ROBOTC, select the matching EV3 configuration, and compile before running it with the appropriate robot and sensors. The original source is preserved as supplied. No new hardware run or compile test was performed during this repository update.
 
-### Sensor Detection
-![Sensor Detection](screenshots/sensor-detection.png)
+## Project history
 
-### Program Execution
-![Program Execution](screenshots/program-execution.png)
-
----
-
-## Future Improvements
-
-- Add obstacle avoidance using ultrasonic sensors
-- Improve navigation accuracy with advanced algorithms
-- Integrate wireless remote monitoring
-- Implement GPS or mapping capabilities
-- Upgrade to AI-based autonomous decision-making
-
----
-
-## How to Run the Project
-
-1. Open the project in ROBOTC.
-2. Connect the robot hardware and sensors.
-3. Compile the program.
-4. Upload the code to the robot controller.
-5. Run the robot and observe autonomous navigation behavior.
-
----
-
-## Author
-
-Developed by 30Gbla
+The repository was first published in May 2026. The original [commit history](https://github.com/30Gbla/Robotics-Navigation-System-ROBOTC../commits/main/) and [evidence](screenshots/) have been retained. The source file and corrected documentation were added in December 2026.
